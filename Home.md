@@ -1,5 +1,6 @@
+Info on this page has been confirmed by testing the API. It is incomplete, because I don't have all devices.
+
 ### Models:
-* NL22: Aurora Light Panels
 * NL29: Canvas
 * NL42: Shapes
 * NL52: Elements
@@ -7,7 +8,7 @@
 * NL81: Blocks
 
 ### SSDP:
-* NL22: Nanoleaf_aurora:light
+* Aurora Light Panels: Nanoleaf_aurora:light
 * NL29: nanoleaf:nl29
 * NL42: nanoleaf:nl42
 * NL52: nanoleaf:nl52
